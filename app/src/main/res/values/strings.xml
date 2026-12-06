@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Video Toolkit</string>
+
+    <!-- Progress notification -->
+    <string name="notif_channel_name">Processing progress</string>
+    <string name="notif_channel_description">Shows the percentage, elapsed and remaining time while a video is being processed.</string>
+    <string name="notif_waiting">Waiting in the queue</string>
+    <string name="notif_preparing">Preparing files</string>
+    <string name="notif_done">Saved to your gallery</string>
+    <string name="notif_cancel">Cancel</string>
+    <string name="notif_dismiss">Dismiss</string>
+
+    <!-- Share sheet -->
+    <string name="share_title">Share with Video Toolkit</string>
+</resources>
