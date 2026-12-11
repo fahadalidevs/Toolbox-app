@@ -203,7 +203,7 @@ private fun CategoryRow(
                             ToolCategory.CONVERT -> "Convert"
                             ToolCategory.EDIT -> "Edit"
                             ToolCategory.PRIVACY -> "Privacy"
-                            ToolCategory.TEXT -> "Text"
+                            ToolCategory.DEV -> "Dev"
                         },
                     )
                 },

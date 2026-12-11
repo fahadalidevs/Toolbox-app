@@ -24,6 +24,13 @@ object ToolId {
     const val TEXT_WATERMARK = "text_watermark"
     const val BLUR = "blur"
     const val SUBTITLES = "subtitles"
+
+    // Developer Tools (5 tools)
+    const val JSON_FORMATTER = "json_formatter"
+    const val BASE64 = "base64_codec"
+    const val URL_CODEC = "url_codec"
+    const val REGEX_TESTER = "regex_tester"
+    const val DATA_FORMATTER = "data_formatter"
 }
 
 /** Which engine executes a tool - shown to the user as a small badge. */
@@ -42,6 +49,7 @@ enum class ToolCategory(val title: String, val subtitle: String) {
     CONVERT("Convert & Compress", "Change format, quality, size and container"),
     EDIT("Edit & Transform", "Trim, merge, crop, retime and colour your clips"),
     PRIVACY("Audio, Text & Privacy", "Soundtracks, captions, watermarks and masking"),
+    DEV("Developer Tools", "JSON, Base64, URL, Regex and Data formatting utilities"),
 }
 
 /** The catalog is engine agnostic - the UI maps this to an [androidx.compose.ui.graphics.vector.ImageVector]. */

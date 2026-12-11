@@ -186,6 +186,53 @@ object ToolCatalog {
             engine = ToolEngine.FFMPEG,
             keywords = listOf("srt", "vtt", "caption", "hardsub", "softsub", "translate"),
         ),
+
+        // ------------------------------------------------------------------ developer tools (5 tools)
+        Tool(
+            id = ToolId.JSON_FORMATTER,
+            title = "JSON Formatter",
+            description = "Pretty-print/format valid JSON with clear syntax error messages and line/position hints for invalid JSON.",
+            category = ToolCategory.DEV,
+            icon = ToolIcon.TEXT,
+            engine = ToolEngine.HYBRID,
+            keywords = listOf("json", "pretty print", "format", "syntax", "lint"),
+        ),
+        Tool(
+            id = ToolId.BASE64,
+            title = "Base64 Encoder & Decoder",
+            description = "UTF-8 safe Base64 encoding and decoding with validation errors on malformed input.",
+            category = ToolCategory.DEV,
+            icon = ToolIcon.TEXT,
+            engine = ToolEngine.HYBRID,
+            keywords = listOf("base64", "encode", "decode", "utf-8"),
+        ),
+        Tool(
+            id = ToolId.URL_CODEC,
+            title = "URL Encoder & Decoder",
+            description = "Encode strings to URL-safe format and decode URL-encoded strings.",
+            category = ToolCategory.DEV,
+            icon = ToolIcon.TEXT,
+            engine = ToolEngine.HYBRID,
+            keywords = listOf("url", "encode", "decode", "percent encoding"),
+        ),
+        Tool(
+            id = ToolId.REGEX_TESTER,
+            title = "Regex Tester / Utility",
+            description = "Test regular expressions against sample text with match highlighting/extraction.",
+            category = ToolCategory.DEV,
+            icon = ToolIcon.TEXT,
+            engine = ToolEngine.HYBRID,
+            keywords = listOf("regex", "regular expression", "match", "pattern", "test"),
+        ),
+        Tool(
+            id = ToolId.DATA_FORMATTER,
+            title = "Code / Data Formatter",
+            description = "Format or clean structured text/data snippets.",
+            category = ToolCategory.DEV,
+            icon = ToolIcon.TEXT,
+            engine = ToolEngine.HYBRID,
+            keywords = listOf("data", "formatter", "snippet", "clean", "code"),
+        ),
     )
 
     private val index: Map<String, Tool> = all.associateBy { it.id }
